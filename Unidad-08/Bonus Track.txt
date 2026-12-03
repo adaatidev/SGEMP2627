@@ -1,0 +1,60 @@
+Domain/
+    Entities/
+        class Mision.cs
+        +idMision: int {get}
+        +nombreMision: string {get, set}
+        +detallesMision: string {get, set}
+        +recompensaMision: int {get, set}
+    
+    Interfaces/
+        Repositories/
+            class IMisionRepository.cs
+            +getMisiones(): List<Mision>
+            +getMisionPorId(idMision: int): Mision
+
+
+Data/
+    Repositories/
+        class MisionRepository.cs
+        implements IMisionRepository
+        +getMisiones(): List<Mision>
+        +getMisionPorId(idMision: int): Mision
+
+
+Application/
+    DTOs/
+        class ListaMisionesConMisionSeleccionadaDTO.cs
+        +listaMisiones: List<Mision> {get}
+        +misionSeleccionada: Mision {get, set}
+        +esDescanso: boolean {get}
+        
+    UseCases/
+        Interfaces/
+            class IListaMisionesConMisionSeleccionadaDTOUseCase.cs
+            +execute(idMision?: int): ListaMisionesConMisionSeleccionadaDTO
+
+        Classes/
+            class ListaMisionesConMisionSeleccionadaDTOUseCase.cs
+            implements IListaMisionesConMisionSeleccionadaDTOUseCase
+            (se le inyecta IMisionRepository)
+            +execute(idMision?: int): ListaMisionesConMisionSeleccionadaDTO
+            // aquí va la restricción horaria
+
+
+UI/
+    Controller/
+        class HomeController.cs
+        (se le inyecta IListaMisionesConMisionSeleccionadaDTOUseCase)
+        +Index(): IActionResult
+        return View(IListaMisionesConMisionSeleccionadaDTOUseCase.execute())
+        [HttpPost]
+        +Index(idMision: int): IActionResult
+        return View(IListaMisionesConMisionSeleccionadaDTOUseCase.execute(idMision: int))
+
+    Views/
+        class Index.cshtml
+
+
+Container/
+    class DI.cs
+    // aquí se define la inyección
