@@ -1,8 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "OYNpugfObVs=",
+  "dgSpecHash": "2KcFLENQ8fI=",
   "success": true,
-  "projectFilePath": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Container\\Container.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\ada.atienza\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Container\\Container.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ada.atienza\\.nuget\\packages\\microsoft.extensions.configuration\\11.0.0\\microsoft.extensions.configuration.11.0.0.nupkg.sha512",
+    "C:\\Users\\ada.atienza\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\11.0.0\\microsoft.extensions.configuration.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\ada.atienza\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\11.0.0\\microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512",
+    "C:\\Users\\ada.atienza\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.0\\microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\ada.atienza\\.nuget\\packages\\microsoft.extensions.primitives\\11.0.0\\microsoft.extensions.primitives.11.0.0.nupkg.sha512"
+  ],
   "logs": []
 }
