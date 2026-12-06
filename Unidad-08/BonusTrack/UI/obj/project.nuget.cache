@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "dgSpecHash": "pd+IJJridlE=",
+  "dgSpecHash": "xdn2b6ITBtU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\ada.atienza\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\UI\\UI.csproj",
+  "projectFilePath": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\UI\\UI.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\ada.atienza\\.nuget\\packages\\microsoft.extensions.configuration\\11.0.0\\microsoft.extensions.configuration.11.0.0.nupkg.sha512",
-    "C:\\Users\\ada.atienza\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\11.0.0\\microsoft.extensions.configuration.abstractions.11.0.0.nupkg.sha512",
-    "C:\\Users\\ada.atienza\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\11.0.0\\microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512",
-    "C:\\Users\\ada.atienza\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.0\\microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512",
-    "C:\\Users\\ada.atienza\\.nuget\\packages\\microsoft.extensions.primitives\\11.0.0\\microsoft.extensions.primitives.11.0.0.nupkg.sha512"
+    "C:\\Users\\chica\\.nuget\\packages\\microsoft.extensions.configuration\\11.0.0\\microsoft.extensions.configuration.11.0.0.nupkg.sha512",
+    "C:\\Users\\chica\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\11.0.0\\microsoft.extensions.configuration.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\chica\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\11.0.0\\microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512",
+    "C:\\Users\\chica\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.0\\microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\chica\\.nuget\\packages\\microsoft.extensions.primitives\\11.0.0\\microsoft.extensions.primitives.11.0.0.nupkg.sha512"
   ],
   "logs": []
 }

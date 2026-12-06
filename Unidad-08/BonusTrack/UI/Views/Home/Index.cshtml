@@ -3,15 +3,24 @@
 
 <h1>Misiones</h1>
 
-if(Model.EsDescanso) {
-    <p>Estás en un periodo de descanso.</p>
-} else {
-<form>
-    <select>
-        @foreach (Mision mision in Model.ListaMisiones)
-        {
-            <option></option>
-        }
-    </select>
-</form>
+@if (Model.EsDescanso)
+{
+	<p>Debes descansar y volver a intentarlo a las 8 de la mañana.</p>
+}
+else
+{
+	<form asp-controller="Home" asp-action="Index" method="post">
+		<label for="idMision">Elige una misión</label>
+		<select id="idMision" name="idMision" asp-items="@(new SelectList(Model.ListaMisiones, "IdMision", "NombreMision", Model.MisionSeleccionada?.IdMision))">
+			<option value="">Selecciona una misión</option>
+		</select>
+		<button type="submit">Ver detalles</button>
+	</form>
+
+	@if (Model.MisionSeleccionada != null)
+	{
+		<h2>@Model.MisionSeleccionada.NombreMision</h2>
+		<p>@Model.MisionSeleccionada.DetallesMision</p>
+		<p>Recompensa: @Model.MisionSeleccionada.RecompensaMision</p>
+	}
 }

@@ -3,28 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{18566757-C428-40C4-A45E-61C732499AD9}|Application\\Application.csproj|c:\\users\\chica\\documents\\github\\sgemp2627\\unidad-08\\bonustrack\\application\\usecases\\classes\\listamisionesconmisionseleccionadadtousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{18566757-C428-40C4-A45E-61C732499AD9}|Application\\Application.csproj|solutionrelative:application\\usecases\\classes\\listamisionesconmisionseleccionadadtousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5B286F5E-1DA4-C61D-7861-80C46E44F0B3}|UI\\UI.csproj|c:\\users\\chica\\documents\\github\\sgemp2627\\unidad-08\\bonustrack\\ui\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B286F5E-1DA4-C61D-7861-80C46E44F0B3}|UI\\UI.csproj|solutionrelative:ui\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{18566757-C428-40C4-A45E-61C732499AD9}|Application\\Application.csproj|c:\\users\\chica\\documents\\github\\sgemp2627\\unidad-08\\bonustrack\\application\\usecases\\interfaces\\ilistamisionesconmisionseleccionadadtousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{18566757-C428-40C4-A45E-61C732499AD9}|Application\\Application.csproj|solutionrelative:application\\usecases\\interfaces\\ilistamisionesconmisionseleccionadadtousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{18566757-C428-40C4-A45E-61C732499AD9}|Application\\Application.csproj|c:\\users\\chica\\documents\\github\\sgemp2627\\unidad-08\\bonustrack\\application\\dtos\\listamisionesconmisionseleccionadadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{18566757-C428-40C4-A45E-61C732499AD9}|Application\\Application.csproj|solutionrelative:application\\dtos\\listamisionesconmisionseleccionadadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8A0751A7-4236-43AD-AE4D-C4787EAD7798}|Domain\\Domain.csproj|c:\\users\\chica\\documents\\github\\sgemp2627\\unidad-08\\bonustrack\\domain\\entities\\mision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8A0751A7-4236-43AD-AE4D-C4787EAD7798}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\mision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{001D290A-6785-47B0-9D95-6BF77BA73B3A}|Data\\Data.csproj|c:\\users\\chica\\documents\\github\\sgemp2627\\unidad-08\\bonustrack\\data\\repositories\\misionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{001D290A-6785-47B0-9D95-6BF77BA73B3A}|Data\\Data.csproj|solutionrelative:data\\repositories\\misionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8A0751A7-4236-43AD-AE4D-C4787EAD7798}|Domain\\Domain.csproj|c:\\users\\chica\\documents\\github\\sgemp2627\\unidad-08\\bonustrack\\domain\\interfaces\\repositories\\imisionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8A0751A7-4236-43AD-AE4D-C4787EAD7798}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\repositories\\imisionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|c:\\users\\chica\\documents\\github\\sgemp2627\\unidad-08\\bonustrack\\application\\usecases\\classes\\listamisionesconmisionseleccionadadtousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\usecases\\classes\\listamisionesconmisionseleccionadadtousecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,91 +18,53 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "ListaMisionesConMisionSeleccionadaDTOUseCase.cs",
               "DocumentMoniker": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Application\\UseCases\\Classes\\ListaMisionesConMisionSeleccionadaDTOUseCase.cs",
               "RelativeDocumentMoniker": "Application\\UseCases\\Classes\\ListaMisionesConMisionSeleccionadaDTOUseCase.cs",
               "ToolTip": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Application\\UseCases\\Classes\\ListaMisionesConMisionSeleccionadaDTOUseCase.cs",
               "RelativeToolTip": "Application\\UseCases\\Classes\\ListaMisionesConMisionSeleccionadaDTOUseCase.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAgwB0AAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T18:11:02.467Z",
+              "WhenOpened": "2026-12-06T16:44:01.226Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "IListaMisionesConMisionSeleccionadaDTOUseCase.cs",
-              "DocumentMoniker": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Application\\UseCases\\Interfaces\\IListaMisionesConMisionSeleccionadaDTOUseCase.cs",
-              "RelativeDocumentMoniker": "Application\\UseCases\\Interfaces\\IListaMisionesConMisionSeleccionadaDTOUseCase.cs",
-              "ToolTip": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Application\\UseCases\\Interfaces\\IListaMisionesConMisionSeleccionadaDTOUseCase.cs",
-              "RelativeToolTip": "Application\\UseCases\\Interfaces\\IListaMisionesConMisionSeleccionadaDTOUseCase.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:48:07.251Z",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\UI\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "UI\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\UI\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "UI\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T08:48:05.726Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
-            },
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1908,
+          "SelectedChildIndex": -1,
+          "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ListaMisionesConMisionSeleccionadaDTO.cs",
-              "DocumentMoniker": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Application\\DTOs\\ListaMisionesConMisionSeleccionadaDTO.cs",
-              "RelativeDocumentMoniker": "Application\\DTOs\\ListaMisionesConMisionSeleccionadaDTO.cs",
-              "ToolTip": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Application\\DTOs\\ListaMisionesConMisionSeleccionadaDTO.cs",
-              "RelativeToolTip": "Application\\DTOs\\ListaMisionesConMisionSeleccionadaDTO.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBUAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:28:53.405Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "MisionRepository.cs",
-              "DocumentMoniker": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Data\\Repositories\\MisionRepository.cs",
-              "RelativeDocumentMoniker": "Data\\Repositories\\MisionRepository.cs",
-              "ToolTip": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Data\\Repositories\\MisionRepository.cs",
-              "RelativeToolTip": "Data\\Repositories\\MisionRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:08:20.366Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Mision.cs",
-              "DocumentMoniker": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Domain\\Entities\\Mision.cs",
-              "RelativeDocumentMoniker": "Domain\\Entities\\Mision.cs",
-              "ToolTip": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Domain\\Entities\\Mision.cs",
-              "RelativeToolTip": "Domain\\Entities\\Mision.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:07:48.684Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IMisionRepository.cs",
-              "DocumentMoniker": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Domain\\Interfaces\\Repositories\\IMisionRepository.cs",
-              "RelativeDocumentMoniker": "Domain\\Interfaces\\Repositories\\IMisionRepository.cs",
-              "ToolTip": "C:\\Users\\chica\\Documents\\GitHub\\SGEMP2627\\Unidad-08\\BonusTrack\\Domain\\Interfaces\\Repositories\\IMisionRepository.cs",
-              "RelativeToolTip": "Domain\\Interfaces\\Repositories\\IMisionRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:04:54.303Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }

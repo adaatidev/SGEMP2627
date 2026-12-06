@@ -9,7 +9,7 @@ namespace Container
 {
     public static class DI
     {
-        public static IServiceCollection AddContainer(IServiceCollection services, IConfiguration configuration)
+        public static IServiceCollection AddContainer(this IServiceCollection services, IConfiguration configuration)
         {
             services.AddScoped<IMisionRepository, MisionRepository>();
             services.AddScoped<IListaMisionesConMisionSeleccionadaDTOUseCase, ListaMisionesConMisionSeleccionadaDTOUseCase>();

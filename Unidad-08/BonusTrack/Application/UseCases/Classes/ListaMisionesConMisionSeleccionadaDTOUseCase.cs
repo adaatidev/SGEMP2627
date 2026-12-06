@@ -26,7 +26,7 @@ namespace Application.UseCases.Classes
         {
             ListaMisionesConMisionSeleccionadaDTO misionDTO;
 
-            bool esDescanso = DateTime.Now.Hour < 8 ? true : false;
+            bool esDescanso = DateTime.Now.Hour < 8;
 
             List<Mision> listadoMisiones = _misionRepository.GetMisiones();
 
