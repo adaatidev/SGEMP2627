@@ -1,0 +1,30 @@
+﻿@model Application.DTOs.ListaMisionesConMisionSeleccionadaDTO
+
+@if (Model.EsDescanso)
+{
+	<p>Debes descansar y volver a intentarlo a las 8 de la mañana.</p>
+}
+else
+{
+	<form method="post">
+		<select name="idMision">
+			<option value="0">-- Selecciona una misión --</option>
+			@foreach (var mision in Model.ListadoMisiones)
+			{
+				<option value="@mision.IdMision" selected="@(Model.MisionSeleccionada?.IdMision == mision.IdMision)">
+					@mision.TituloMision
+				</option>
+			}
+		</select>
+		<button type="submit">Ver detalles</button>
+	</form>
+
+	@if (Model.MisionSeleccionada != null)
+	{
+		<div>
+			<h3>@Model.MisionSeleccionada.TituloMision</h3>
+			<p>@Model.MisionSeleccionada.DetallesMision</p>
+			<p>Recompensa: @Model.MisionSeleccionada.RecompensaMision créditos</p>
+		</div>
+	}
+}
