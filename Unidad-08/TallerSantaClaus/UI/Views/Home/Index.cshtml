@@ -1,0 +1,76 @@
+﻿@model Application.DTOs.TallerSantaDTO
+
+<h1>Taller de Santa Claus :D</h1>
+
+@* 0. Mensaje de aviso o error de las reglas de negocio *@
+@if (!string.IsNullOrEmpty(Model.Mensaje))
+{
+	<div style="padding: 10px; margin-bottom: 15px; border: 1px solid; color: @(Model.EsError == true ? "darkred" : "darkgreen"); background-color: @(Model.EsError == true ? "#ffe6e6" : "#e6ffe6");">
+		<strong>@Model.Mensaje</strong>
+	</div>
+}
+
+@* 1. Selector de niño (Consulta) *@
+<form asp-controller="Home" asp-action="VerCarta" method="post">
+	<label asp-for="IdCartaSeleccionada">Lista de niños:</label>
+	<select asp-for="IdCartaSeleccionada" asp-items="@(new SelectList(Model.ListadoCartas, "IdCarta", "Nombre"))">
+		<option value="">Selecciona un niño c:</option>
+	</select>
+	<button type="submit">Ver carta</button>
+</form>
+
+<hr />
+
+@* 2. Detalle y formulario de edición (solo visible si hay carta seleccionada) *@
+@if (Model.CartaSeleccionada != null)
+{
+	<h2>Carta de @Model.CartaSeleccionada.Nombre</h2>
+	<ul>
+		<li><strong>Ciudad:</strong> @Model.CartaSeleccionada.Ciudad</li>
+		<li><strong>Regalo pedido:</strong> @Model.CartaSeleccionada.RegaloPedido</li>
+		<li><strong>Estado actual:</strong> @Model.CartaSeleccionada.Estado</li>
+	</ul>
+
+	<h3>Editar carta</h3>
+	<form asp-controller="Home" asp-action="EditarCarta" method="post">
+		@* Campo oculto imprescindible para saber qué carta se está editando *@
+		<input type="hidden" asp-for="IdCartaSeleccionada" />
+
+		<div>
+			<label asp-for="RegaloCambiado">Regalo pedido:</label>
+			<input asp-for="RegaloCambiado" />
+		</div>
+
+		<div>
+			<label>Estado:</label>
+			<label><input type="radio" asp-for="EstadoCambiado" value="Pendiente" /> Pendiente</label>
+			<label><input type="radio" asp-for="EstadoCambiado" value="Fabricado" /> Fabricado</label>
+			<label><input type="radio" asp-for="EstadoCambiado" value="Carbón" /> Carbón</label>
+		</div>
+
+		<button type="submit">Guardar cambios</button>
+	</form>
+
+	<hr />
+}
+
+@* 3. Formulario para añadir una nueva carta *@
+<h2>Añadir nueva carta</h2>
+<form asp-controller="Home" asp-action="AnadirCarta" method="post">
+	<div>
+		<label asp-for="NuevoNombre">Nombre del niño:</label>
+		<input asp-for="NuevoNombre" />
+	</div>
+
+	<div>
+		<label asp-for="NuevaCiudad">Ciudad:</label>
+		<input asp-for="NuevaCiudad" />
+	</div>
+
+	<div>
+		<label asp-for="NuevoRegalo">Regalo solicitado:</label>
+		<input asp-for="NuevoRegalo" />
+	</div>
+
+	<button type="submit">Añadir carta</button>
+</form>
