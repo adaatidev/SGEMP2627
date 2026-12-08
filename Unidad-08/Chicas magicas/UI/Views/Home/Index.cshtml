@@ -1,0 +1,71 @@
+﻿@model Application.DTOs.RegistroChicasMagicasDTO
+
+<h2>Consultar Distrito</h2>
+<form asp-action="Index" method="post">
+	<select asp-for="IdDistritoSeleccionado" asp-items="@(new SelectList(Model.ListadoDistritos, "IdDistrito", "NombreDistrito"))">
+		<option value="">-- Selecciona un distrito --</option>
+	</select>
+	<button type="submit">Consultar distrito</button>
+</form>
+
+@if (Model.ListadoChicasPorDistrito != null)
+{
+	<table>
+		<thead>
+			<tr>
+				<th>Nombre</th>
+				<th>Arma Mágica</th>
+				<th>Nivel de Corrupción (%)</th>
+				<th>Estado</th>
+			</tr>
+		</thead>
+		<tbody>
+			@foreach (var chica in Model.ListadoChicasPorDistrito)
+			{
+				<tr>
+					<td>@chica.NombreChica</td>
+					<td>@chica.ArmaMagica</td>
+					<td>@chica.NivelCorrupcion%</td>
+					<td>@chica.Estado</td>
+				</tr>
+			}
+		</tbody>
+	</table>
+}
+
+<hr />
+
+<h2>Registrar Nueva Chica Mágica</h2>
+
+@if (!string.IsNullOrEmpty(Model.Mensaje))
+{
+	<p>@Model.Mensaje</p>
+}
+
+<form asp-action="AnadirChicaMagica" method="post">
+	<input type="hidden" asp-for="IdDistritoSeleccionado" />
+
+	<div>
+		<label asp-for="NombreChicaNueva">Nombre:</label>
+		<input asp-for="NombreChicaNueva" type="text" />
+	</div>
+
+	<div>
+		<label asp-for="ArmaMagicaNueva">Arma Mágica:</label>
+		<input asp-for="ArmaMagicaNueva" type="text" />
+	</div>
+
+	<div>
+		<label asp-for="IdDistritoNuevo">Distrito asignado:</label>
+		<select asp-for="IdDistritoNuevo" asp-items="@(new SelectList(Model.ListadoDistritos, "IdDistrito", "NombreDistrito"))">
+			<option value="">-- Selecciona un distrito --</option>
+		</select>
+	</div>
+
+	<div>
+		<label asp-for="NivelCorrupcionNuevo">Nivel de Corrupción inicial (0-100):</label>
+		<input asp-for="NivelCorrupcionNuevo" type="number" />
+	</div>
+
+	<button type="submit">Registrar contrato</button>
+</form>

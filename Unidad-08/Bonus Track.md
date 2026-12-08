@@ -42,10 +42,10 @@ UI/
     Controllers/
         public class HomeController.cs
         (se le inyecta IListaMisionesConMisionSeleccionadaDTOUseCase)
-        public IActionResult Index()
+        +IActionResult Index()
         return View(misionDTO)
         [HttpPost]
-        public IActionResult Index(int idMision)
+        +IActionResult Index(int idMision)
         return View(misionDTO)
 
     Views/
@@ -55,4 +55,4 @@ UI/
 
 Container/
     public static class DI.cs
-    +static IServiceCollection AddContainer(this IServiceCollection services, IConfiguration configuration)
+    +static IServiceCollection AddContainer(this IServiceCollection services IConfiguration configuration)
